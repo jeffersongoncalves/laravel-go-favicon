@@ -2,6 +2,10 @@
 
 # Laravel Go Favicon
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-favicon?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-favicon/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-favicon/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-favicon/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-favicon?style=flat-square)](LICENSE.md)
+
 A favicon set for [Laravel for Go](https://go.laravel.com): `/favicon.ico` and `/browserconfig.xml` routes, plus the icon, Apple touch and `msapplication` `<head>` tags. Icons live in `resources/favicon/` and go through the Vite build, so URLs come from the Vite manifest.
 
 Go port of [jeffersongoncalves/laravel-favicon](https://github.com/jeffersongoncalves/laravel-favicon).
